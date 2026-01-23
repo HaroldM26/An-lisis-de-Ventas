@@ -1,0 +1,21 @@
+venta_id,fecha,producto_id,tienda,cantidad
+1,2024-01-05,1,Tienda Norte,5
+2,2024-01-06,4,Tienda Norte,8
+3,2024-01-07,6,Tienda Sur,6
+4,2024-01-08,2,Tienda Centro,4
+5,2024-01-10,8,Tienda Norte,3
+6,2024-01-12,9,Tienda Sur,2
+7,2024-01-15,3,Tienda Centro,5
+8,2024-01-18,7,Tienda Norte,7
+9,2024-01-20,10,Tienda Sur,6
+10,2024-02-02,1,Tienda Centro,10
+11,2024-02-04,5,Tienda Norte,2
+12,2024-02-06,4,Tienda Sur,9
+13,2024-02-08,6,Tienda Centro,8
+14,2024-02-10,2,Tienda Norte,6
+15,2024-02-12,3,Tienda Sur,4
+16,2024-02-15,8,Tienda Centro,5
+17,2024-02-18,7,Tienda Sur,9
+18,2024-02-20,10,Tienda Norte,7
+19,2024-03-03,1,Tienda Sur,12
+20,2024-03-05,9,Tienda Centro,3

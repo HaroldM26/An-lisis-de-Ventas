@@ -1,0 +1,11 @@
+producto_id,producto,categoria,costo_unitario,precio_unitario,stock
+1,Arroz 1kg,Abarrotes,2.5,3.5,120
+2,Frijol 1kg,Abarrotes,3.0,4.2,80
+3,Aceite 1L,Abarrotes,4.5,6.0,40
+4,Leche 1L,Lacteos,1.8,2.6,150
+5,Queso 500g,Lacteos,5.0,7.5,25
+6,Manzana kg,Frutas,1.2,2.0,60
+7,Plátano kg,Frutas,0.9,1.6,90
+8,Pollo kg,Carnes,3.8,6.5,30
+9,Carne res kg,Carnes,6.5,10.0,20
+10,Huevos docena,Abarrotes,2.2,3.2,110
